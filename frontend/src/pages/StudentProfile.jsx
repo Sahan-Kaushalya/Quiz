@@ -589,7 +589,7 @@ export default function StudentProfile() {
 													value={reviewText}
 													onChange={(e) => setReviewText(e.target.value)}
 													rows={3}
-													className="w-full rounded-2xl border border-outline-variant bg-white px-4 py-3 text-sm text-on-surface outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15 resize-none"
+													className="w-full rounded-lg border border-outline-variant bg-white px-4 py-3 text-sm text-on-surface outline-none transition focus:border-primary focus:ring-2 focus:ring-primary/15 resize-none"
 												/>
 											</div>
 
